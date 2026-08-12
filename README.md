@@ -1,4 +1,4 @@
-## Hi there 👋
+<h1> Hi, I'm <b>Pratham!</b> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f60e/512.gif" alt="😎" width="35" height="35"> </h1>
 
 <!--
 **prathmyx/prathmyx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
