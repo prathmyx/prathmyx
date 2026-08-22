@@ -158,7 +158,7 @@ int main() {
 
 ## `git log --stats`
 
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=prathmyx&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&rank_icon=github"
     height="165"
@@ -169,7 +169,7 @@ int main() {
     height="165"
     alt="GitHub Streak"
   />
-</p>
+</p> -->
 
 <p align="center">
   <img
@@ -180,7 +180,7 @@ int main() {
 
 ---
 
-## `watch -n 1 github/contributions`
+<!-- ## `watch -n 1 github/contributions`
 
 <p align="center">
   <img
@@ -189,7 +189,7 @@ int main() {
   />
 </p>
 
-> The snake moves because apparently contributions taste better than grass. 🐍
+> The snake moves because apparently contributions taste better than grass. 🐍 -->
 
 ---
 
