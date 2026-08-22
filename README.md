@@ -128,7 +128,6 @@ print(me.greet("fellow human"))
 
 ```cpp
 #include <iostream>
-
 using namespace std;
 
 int main() {
@@ -148,7 +147,7 @@ int main() {
         }
     }
 
-    return improved_version_of_myself;
+    return little_more_happy_me;
 }
 ```
 
