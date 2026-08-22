@@ -12,7 +12,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&height=45&lines=while+not+solved%3A+keep+thinking()+%F0%9F%A7%A9;Competitive+Programmer+by+logic%2C+Developer+by+curiosity.;Turning+edge+cases+into+core+memories.;Currently+unlocking%3A+Backend+%2B+AI%2FML+%F0%9F%9A%80"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&height=45&lines=while+not+solved%3A+keep+thinking()+%F0%9F%A7%A9;Competitive+Programmer+by+logic%2C+Developer+by+curiosity.;Currently+unlocking%3A+Backend+%2B+AI%2FML+%F0%9F%9A%80"
     alt="Typing Animation"
   />
 </p>
