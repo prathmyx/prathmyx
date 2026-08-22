@@ -1,9 +1,9 @@
 <!-- ═══════════════════════════════════════════════════════════════
      PRATHAM'S GITHUB PROFILE
-     Built with curiosity, caffeine, and an unreasonable number of commits.
+     Built with curiosity, and an unreasonable number of commits.
      ═══════════════════════════════════════════════════════════════ -->
 
-<!-- HERO -->
+<!-- HackerBadshah -->
 
 <h1 align="center">
   Hi, I'm <a href="https://github.com/prathmyx">Pratham Yadav</a>
@@ -31,7 +31,7 @@
 class Pratham:
     """
     A problem solver running on curiosity,
-    logic, and occasionally questionable sleep schedules.
+    logic, and urge to learn Everything.
     """
 
     def __init__(self):
