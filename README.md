@@ -12,7 +12,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&height=45&lines=while+not+solved%3A+keep+thinking()+%F0%9F%A7%A9;Competitive+Programmer+by+logic%2C+Developer+by+curiosity.;Currently+unlocking%3A+Backend+%2B+AI%2FML+%F0%9F%9A%80"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&height=45&lines=while+not+solved%3A+keep+thinking()+%F0%9F%A7%A9;Competitive+Programmer+by+logic%2C+Developer+by+curiosity."
     alt="Typing Animation"
   />
 </p>
@@ -52,7 +52,7 @@ class Pratham:
 
         self.backend = [
             "Node.js",
-            "Backend Development 🚧"
+            "Express"
         ]
 
         self.currently_learning = [
@@ -99,8 +99,7 @@ print(me.greet("fellow human"))
 ├─────────────────────────────────────────────────────────────┤
 │                                                             │
 │  🧩  Competitive Programming    █████████░  ACTIVE         │
-│  ⚛️  Frontend Development       ████████░░  BUILDING       │
-│  ⚙️  Backend Development        █████░░░░░  LEARNING       │
+│  ⚛️  Web Development            ████████░░  BUILDING       │
 │  🧠  AI / Machine Learning      ███░░░░░░░  EXPLORING      │
 │                                                             │
 │  > curiosity:     unlimited                                 │
