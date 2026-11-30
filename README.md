@@ -47,12 +47,13 @@ class Pratham:
         self.frontend = [
             "HTML",
             "CSS",
-            "React ⚛️"
+            "React",
+            "Next.js"
         ]
 
         self.backend = [
-            "Node.js",
-            "Express"
+            "Node.js (Express)",
+            "Python (FastAPI)"
         ]
 
         self.currently_learning = [
@@ -89,66 +90,14 @@ print(me.greet("fellow human"))
 
 ---
 
-<!-- NOW LOADING -->
-
-## `system_status.py`
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│  PRATHMYX.DEV :: SYSTEM STATUS                              │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  🧩  Competitive Programming    █████████░  ACTIVE         │
-│  ⚛️  Web Development            ████████░░  BUILDING       │
-│  🧠  AI / Machine Learning      ███░░░░░░░  EXPLORING      │
-│                                                             │
-│  > curiosity:     unlimited                                 │
-│  > edge_cases:    always present                            │
-│  > next_commit:   loading...                                │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
-
----
-
 <!-- TECH CONSTELLATION -->
 
 ## `tech.constellation`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react,nodejs,git,github,vscode,linux&theme=dark&perline=13" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react,nextjs,nodejs,git,github,vscode,linux&theme=dark&perline=13" />
 </p>
 
----
-
-<!-- COMPETITIVE PROGRAMMING -->
-
-## `competitive_programming.cpp`
-
-```cpp
-#include <iostream>
-using namespace std;
-
-int main() {
-    string goal = "solve the next problem";
-
-    while (alive) {
-        read_problem();
-
-        think();
-
-        if (solution_found()) {
-            code();
-            submit();
-        } else {
-            stare_at_the_problem();
-            try_again();
-        }
-    }
-
-    return little_more_happy_me;
-}
-```
 
 ---
 
